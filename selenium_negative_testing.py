@@ -50,6 +50,7 @@ print(f'"{warning_text}" is the found warning text.')
 assert warning_text == "Epic sadface: Username and password do not match any user in this service", "Фактический текст ошибки должен совпадать с ожидаемым."
 print("The current warning text is correct.")
 
+#  Найдём кнопку закрытия окна (с сообщением об ошибке) и кликнем по ней
 driver.find_element(By.XPATH, "//button[@class='error-button']").click()
 print("Error button click")
 
